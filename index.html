@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopZone | Amazon-style Ecommerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <a class="logo" href="#">shop<span>zone</span></a>
+
+        <div class="delivery">
+          <small>Deliver to</small>
+          <strong>India</strong>
+        </div>
+
+        <form id="searchForm" class="search" role="search">
+          <select id="categoryFilter" aria-label="Filter by category">
+            <option value="all">All</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="home">Home</option>
+            <option value="books">Books</option>
+          </select>
+          <input id="searchInput" type="search" placeholder="Search products" />
+          <button type="submit" aria-label="Search">🔍</button>
+        </form>
+
+        <div class="top-links">
+          <a href="#">Account</a>
+          <a href="#">Returns</a>
+          <button id="openCart" class="cart-link">Cart <span id="cartCount">0</span></button>
+        </div>
+      </div>
+
+      <nav class="sub-nav">
+        <a href="#">All</a>
+        <a href="#deals">Today's Deals</a>
+        <a href="#products">Best Sellers</a>
+        <a href="#products">Mobiles</a>
+        <a href="#products">Home</a>
+        <a href="#products">Fashion</a>
+        <a href="#">Customer Service</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Great deals on top categories</h1>
+          <p>Save big on electronics, fashion, home essentials and more.</p>
+          <a href="#products" class="cta">Shop now</a>
+        </div>
+      </section>
+
+      <section id="deals" class="deals-grid wrapper">
+        <article class="deal-card">
+          <h3>Up to 60% off Electronics</h3>
+          <p>Headphones, smartwatches and accessories.</p>
+        </article>
+        <article class="deal-card">
+          <h3>Fashion Deals</h3>
+          <p>New trends with exclusive daily discounts.</p>
+        </article>
+        <article class="deal-card">
+          <h3>Home Essentials</h3>
+          <p>Kitchen, decor and cleaning products.</p>
+        </article>
+        <article class="deal-card">
+          <h3>Books & Learning</h3>
+          <p>Bestsellers, exam prep and kids books.</p>
+        </article>
+      </section>
+
+      <section id="products" class="wrapper products-section">
+        <div class="section-head">
+          <h2>Recommended for you</h2>
+          <p id="resultInfo">Showing all products</p>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+      <div class="cart-head">
+        <h3>Shopping Cart</h3>
+        <button id="closeCart" aria-label="Close">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-foot">
+        <p>Subtotal: <strong id="cartTotal">$0.00</strong></p>
+        <button id="checkoutBtn">Proceed to Buy</button>
+      </div>
+    </aside>
+    <div id="overlay" class="overlay hidden"></div>
+
+    <footer>
+      <a href="#" class="back-top">Back to top</a>
+      <div class="footer-links wrapper">
+        <div>
+          <h4>Get to Know Us</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div>
+          <h4>Make Money with Us</h4>
+          <a href="#">Sell on ShopZone</a>
+          <a href="#">Affiliate Program</a>
+          <a href="#">Advertise</a>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <a href="#">Payments</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
